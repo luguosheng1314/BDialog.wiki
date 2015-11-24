@@ -1,0 +1,1 @@
+首先引入BDialog.js文件和BDialog/css/default.css文件来
